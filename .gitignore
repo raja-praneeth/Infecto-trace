@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+
+# Runtime-generated data (not source data)
+generated_data.csv
+uploaded_data.csv
+
+# Streamlit
+.streamlit/secrets.toml
